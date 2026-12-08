@@ -1,0 +1,13 @@
+{
+  "name": "lab4-sql-basics",
+  "version": "1.0.0",
+  "description": "ЛР №4. Основы SQL. Работа с SQLite",
+  "main": "db.js",
+  "scripts": {
+    "start": "node db.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}
